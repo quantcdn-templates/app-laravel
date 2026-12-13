@@ -8,6 +8,7 @@ A production-ready Laravel application template for Quant Cloud, featuring PHP 8
 
 - **Laravel 11** - Latest version of the Laravel framework
 - **PHP 8.4** with common extensions (GD, PDO, BCMath, Redis, etc.)
+- **PHP 8.5** images are also published: each tag has a `-php8.5` variant (for example `:latest-php8.5`). The tags without a suffix stay on PHP 8.4.
 - **Apache + mod_php** - Simple single-container setup
 - **MySQL 8.4** database
 - **Composer** for dependency management
